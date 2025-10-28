@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University website Design - Easy Tutorials</title>
+    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+    <section class=" sub-header">
+        <nav>
+            <a href="index.html"><img src="eduford_img/logo.png" ></a>
+            <div class="nav-links"  id="navLinks">
+                            <!---------------font awesome 4 cdn(websie)--------->
+
+                <i class="fa fa-times" onclick="hideMenu()" ></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSE</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+                        <!---------------font awesome 4 icons(websie)--------->
+
+            <i class="fa fa-bars" onclick="showMenu()" ></i>
+        </nav>
+        <h1>About Us</h1>
+
+    </section>
+    <!------about us content------>
+    <section class="about us">
+        <div class="row">
+            <div class="about-col">
+                <h1>we are the world's largest University</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In ratione laboriosam accusamus
+                     molestiae impedit vero fugiat quos mollitia aliquam dolor non illum velit iure quod quasi hic sed ipsum, 
+                     commodi modi ullam excepturi quo nisi accusantium! Architecto, quibusdam possimus? 
+                    Excepturi ullam doloremque consectetur illum ex ut, sunt vero numquam possimus?</p>
+                <a href="" class="hero-dtn red-dtn">EXPLORE NOW</a>     
+            </div>
+            <div class="about-col">
+                <img src="eduford_img/about.jpg">
+            </div>
+        </div>
+
+    </section>
+           
+
+<!------------footer------>
+
+<section class="footer">
+    <h4>About Us</h4>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis dolorem
+         ipsam eligendi similique aspernatur nihil<br>
+         fuga sapiente repellat amet iusto! Nostrum voluptas aperiam vitae accusamus?</p>
+         <div class="icons">
+    <i class="fa-brands fa-facebook-f"></i>
+    <i class="fa-brands fa-twitter"></i>
+    <i class="fa-brands fa-instagram"></i>
+    <i class="fa-brands fa-linkedin-in"></i>
+</div>
+<p>Made With<i class="fa-regular fa-heart"></i>by Easy Tutorials</p>
+</section>
+
+    <!----------------javascript for toggle Menu-------->
+    <script>
+
+        var navLinks= document.getElementById("navLinks");
+
+        function showMenu(){
+            navLinks.style.right="0";
+        }
+        function hideMenu(){
+            navLinks.style.right="-200px";
+        }
+
+
+
+    </script>
+</body>
+</html>
